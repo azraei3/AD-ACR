@@ -1,0 +1,54 @@
+[2025-12-09 11:45:03] Raw POST (book_slot): {"room":"02.31.01","purpose":"Lab Test","description":"Test 1","tel":"0133801098","slots":[{"date":"2025-12-12","slot":"15:00-15:50"},{"date":"2025-12-12","slot":"16:00-16:50"}]}
+[2025-12-09 11:45:03] Book request: user=6 room_id=02.31.01 slots_count=2
+[2025-12-09 11:45:03] session_id column present: yes
+[2025-12-09 11:45:03] Inserted pending booking id=89: user=6, room=02.31.01, date=2025-12-12, slot=15:00-15:50, session=B089, ticket=B0089
+[2025-12-09 11:45:03] Inserted pending booking id=90: user=6, room=02.31.01, date=2025-12-12, slot=16:00-16:50, session=B089, ticket=B0090
+[2025-12-09 11:45:03] Returning results: [{"id":89,"date":"2025-12-12","slot":"15:00-15:50","success":true,"status":"pending","active_key":"BK00000089","ticket":"B0089","session_id":"B089"},{"id":90,"date":"2025-12-12","slot":"16:00-16:50","success":true,"status":"pending","active_key":"BK00000090","ticket":"B0090","session_id":"B089"}]
+[2025-12-09 11:58:30] Raw POST (book_slot): {"room":"02.31.01","purpose":"Lab Test 34","description":"Test 13","tel":"0133801098","slots":[{"date":"2025-12-12","slot":"15:00-15:50"},{"date":"2025-12-12","slot":"16:00-16:50"}]}
+[2025-12-09 11:58:30] Book request: user=6 room_id=02.31.01 slots_count=2
+[2025-12-09 11:58:30] session_id column present: yes
+[2025-12-09 11:58:30] Inserted pending booking id=91: user=6, room=02.31.01, date=2025-12-12, slot=15:00-15:50, session=B091, ticket=B0091
+[2025-12-09 11:58:30] Inserted pending booking id=92: user=6, room=02.31.01, date=2025-12-12, slot=16:00-16:50, session=B091, ticket=B0092
+[2025-12-09 11:58:30] Returning results: [{"id":91,"date":"2025-12-12","slot":"15:00-15:50","success":true,"status":"pending","active_key":"BK00000091","ticket":"B0091","session_id":"B091"},{"id":92,"date":"2025-12-12","slot":"16:00-16:50","success":true,"status":"pending","active_key":"BK00000092","ticket":"B0092","session_id":"B091"}]
+[2025-12-09 11:58:43] Raw POST (book_slot): {"room":"02.36.01","purpose":"Lab Test","description":"Test 1","tel":"0133801098","slots":[{"date":"2025-12-12","slot":"14:00-14:50"},{"date":"2025-12-12","slot":"15:00-15:50"}]}
+[2025-12-09 11:58:43] Book request: user=6 room_id=02.36.01 slots_count=2
+[2025-12-09 11:58:43] session_id column present: yes
+[2025-12-09 11:58:43] Inserted pending booking id=93: user=6, room=02.36.01, date=2025-12-12, slot=14:00-14:50, session=B093, ticket=B0093
+[2025-12-09 11:58:43] Inserted pending booking id=94: user=6, room=02.36.01, date=2025-12-12, slot=15:00-15:50, session=B093, ticket=B0094
+[2025-12-09 11:58:43] Returning results: [{"id":93,"date":"2025-12-12","slot":"14:00-14:50","success":true,"status":"pending","active_key":"BK00000093","ticket":"B0093","session_id":"B093"},{"id":94,"date":"2025-12-12","slot":"15:00-15:50","success":true,"status":"pending","active_key":"BK00000094","ticket":"B0094","session_id":"B093"}]
+[2025-12-14 12:45:17] Raw POST (book_slot): {"room":"03.63.01","purpose":"dasdasdas","description":"dasdasdas","tel":"dasdasda","slots":[{"date":"2025-12-15","slot":"08:00-08:50"},{"date":"2025-12-15","slot":"09:00-09:50"}]}
+[2025-12-14 12:45:17] Book request: user=6 room_id=03.63.01 slots_count=2
+[2025-12-14 12:45:17] session_id column present: yes
+[2025-12-14 12:45:17] Inserted pending booking id=95: user=6, room=03.63.01, date=2025-12-15, slot=08:00-08:50, session=B095, ticket=B0095
+[2025-12-14 12:45:17] Inserted pending booking id=96: user=6, room=03.63.01, date=2025-12-15, slot=09:00-09:50, session=B095, ticket=B0096
+[2025-12-14 12:45:17] Returning results: [{"id":95,"date":"2025-12-15","slot":"08:00-08:50","success":true,"status":"pending","active_key":"BK00000095","ticket":"B0095","session_id":"B095"},{"id":96,"date":"2025-12-15","slot":"09:00-09:50","success":true,"status":"pending","active_key":"BK00000096","ticket":"B0096","session_id":"B095"}]
+[2025-12-14 12:45:24] Raw POST (book_slot): {"room":"03.63.01","purpose":"dasdasda","description":"dasdada","tel":"312312321312312312","slots":[{"date":"2025-12-17","slot":"11:00-11:50"},{"date":"2025-12-17","slot":"12:00-12:50"}]}
+[2025-12-14 12:45:24] Book request: user=6 room_id=03.63.01 slots_count=2
+[2025-12-14 12:45:24] session_id column present: yes
+[2025-12-14 12:45:24] Inserted pending booking id=97: user=6, room=03.63.01, date=2025-12-17, slot=11:00-11:50, session=B097, ticket=B0097
+[2025-12-14 12:45:24] Inserted pending booking id=98: user=6, room=03.63.01, date=2025-12-17, slot=12:00-12:50, session=B097, ticket=B0098
+[2025-12-14 12:45:24] Returning results: [{"id":97,"date":"2025-12-17","slot":"11:00-11:50","success":true,"status":"pending","active_key":"BK00000097","ticket":"B0097","session_id":"B097"},{"id":98,"date":"2025-12-17","slot":"12:00-12:50","success":true,"status":"pending","active_key":"BK00000098","ticket":"B0098","session_id":"B097"}]
+[2025-12-14 12:45:31] Raw POST (book_slot): {"room":"03.63.01","purpose":"Lab Test","description":"dasdas","tel":"a312312321312","slots":[{"date":"2025-12-16","slot":"10:00-10:50"},{"date":"2025-12-16","slot":"09:00-09:50"}]}
+[2025-12-14 12:45:31] Book request: user=6 room_id=03.63.01 slots_count=2
+[2025-12-14 12:45:31] session_id column present: yes
+[2025-12-14 12:45:31] Inserted pending booking id=99: user=6, room=03.63.01, date=2025-12-16, slot=10:00-10:50, session=B099, ticket=B0099
+[2025-12-14 12:45:31] Inserted pending booking id=100: user=6, room=03.63.01, date=2025-12-16, slot=09:00-09:50, session=B099, ticket=B0100
+[2025-12-14 12:45:31] Returning results: [{"id":99,"date":"2025-12-16","slot":"10:00-10:50","success":true,"status":"pending","active_key":"BK00000099","ticket":"B0099","session_id":"B099"},{"id":100,"date":"2025-12-16","slot":"09:00-09:50","success":true,"status":"pending","active_key":"BK00000100","ticket":"B0100","session_id":"B099"}]
+[2025-12-14 12:45:39] Raw POST (book_slot): {"room":"03.63.01","purpose":"adasdasda","description":"asdasdasd","tel":"312312312312312","slots":[{"date":"2025-12-18","slot":"15:00-15:50"},{"date":"2025-12-18","slot":"16:00-16:50"},{"date":"2025-12-18","slot":"17:00-17:50"}]}
+[2025-12-14 12:45:39] Book request: user=6 room_id=03.63.01 slots_count=3
+[2025-12-14 12:45:39] session_id column present: yes
+[2025-12-14 12:45:39] Inserted pending booking id=101: user=6, room=03.63.01, date=2025-12-18, slot=15:00-15:50, session=B101, ticket=B0101
+[2025-12-14 12:45:39] Inserted pending booking id=102: user=6, room=03.63.01, date=2025-12-18, slot=16:00-16:50, session=B101, ticket=B0102
+[2025-12-14 12:45:39] Inserted pending booking id=103: user=6, room=03.63.01, date=2025-12-18, slot=17:00-17:50, session=B101, ticket=B0103
+[2025-12-14 12:45:39] Returning results: [{"id":101,"date":"2025-12-18","slot":"15:00-15:50","success":true,"status":"pending","active_key":"BK00000101","ticket":"B0101","session_id":"B101"},{"id":102,"date":"2025-12-18","slot":"16:00-16:50","success":true,"status":"pending","active_key":"BK00000102","ticket":"B0102","session_id":"B101"},{"id":103,"date":"2025-12-18","slot":"17:00-17:50","success":true,"status":"pending","active_key":"BK00000103","ticket":"B0103","session_id":"B101"}]
+[2025-12-14 12:45:46] Raw POST (book_slot): {"room":"03.63.01","purpose":"dadasdas","description":"dasdas","tel":"3123213123123","slots":[{"date":"2025-12-19","slot":"14:00-14:50"}]}
+[2025-12-14 12:45:46] Book request: user=6 room_id=03.63.01 slots_count=1
+[2025-12-14 12:45:46] session_id column present: yes
+[2025-12-14 12:45:46] Inserted pending booking id=104: user=6, room=03.63.01, date=2025-12-19, slot=14:00-14:50, session=B104, ticket=B0104
+[2025-12-14 12:45:46] Returning results: [{"id":104,"date":"2025-12-19","slot":"14:00-14:50","success":true,"status":"pending","active_key":"BK00000104","ticket":"B0104","session_id":"B104"}]
+[2025-12-14 12:45:52] Raw POST (book_slot): {"room":"03.63.01","purpose":"asdasdasdas","description":"dadasdasdas","tel":"312312312312312312","slots":[{"date":"2025-12-15","slot":"17:00-17:50"},{"date":"2025-12-15","slot":"16:00-16:50"}]}
+[2025-12-14 12:45:52] Book request: user=6 room_id=03.63.01 slots_count=2
+[2025-12-14 12:45:52] session_id column present: yes
+[2025-12-14 12:45:52] Inserted pending booking id=105: user=6, room=03.63.01, date=2025-12-15, slot=17:00-17:50, session=B105, ticket=B0105
+[2025-12-14 12:45:52] Inserted pending booking id=106: user=6, room=03.63.01, date=2025-12-15, slot=16:00-16:50, session=B105, ticket=B0106
+[2025-12-14 12:45:52] Returning results: [{"id":105,"date":"2025-12-15","slot":"17:00-17:50","success":true,"status":"pending","active_key":"BK00000105","ticket":"B0105","session_id":"B105"},{"id":106,"date":"2025-12-15","slot":"16:00-16:50","success":true,"status":"pending","active_key":"BK00000106","ticket":"B0106","session_id":"B105"}]
